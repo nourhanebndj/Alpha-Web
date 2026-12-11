@@ -25,7 +25,7 @@
     "ctaTalk": "Parler de votre projet",
     "ctaWork": "Voir nos réalisations",
     "badgeProjects": "projets livrés",
-    "badgeSatisfaction": "satisfaction client"
+    "badgeSatisfaction": "sur Google"
   },
   "services": {
     "title": "Tout ce qu’il faut pour réussir en ligne",
@@ -34,25 +34,45 @@
       {
         "title": "Sites web",
         "text": "Des sites modernes, rapides et adaptés à vos objectifs.",
-        "items": ["Sites vitrines", "Sites e-commerce", "Sites web sur mesure"]
+        "items": [
+          "Sites vitrines",
+          "Sites e-commerce",
+          "Sites web sur mesure"
+        ]
       },
       {
         "title": "Applications",
         "text": "Des applications intuitives pour simplifier le quotidien de vos utilisateurs.",
-        "items": ["Applications mobiles iOS et Android", "Applications web", "Plateformes sur mesure"]
+        "items": [
+          "Applications mobiles iOS et Android",
+          "Applications web",
+          "Plateformes sur mesure"
+        ]
       },
       {
         "title": "Logiciels ERP",
         "text": "Des solutions de gestion pour centraliser et optimiser votre activité.",
-        "items": ["Gestion commerciale et des stocks", "Gestion des clients et des commandes", "Automatisation des processus"]
+        "items": [
+          "Gestion commerciale et des stocks",
+          "Gestion des clients et des commandes",
+          "Automatisation des processus"
+        ]
       }
     ]
   },
   "stats": [
-    { "suffix": "", "label": "projets livrés" },
-    { "suffix": " ans", "label": "d’expertise digitale" },
-    { "suffix": "%", "label": "de clients qui continuent avec nous" },
-    { "suffix": "", "label": "experts à vos côtés" }
+    {
+      "suffix": "",
+      "label": "projets livrés"
+    },
+    {
+      "suffix": " ans",
+      "label": "d’expertise digitale"
+    },
+    {
+      "suffix": "",
+      "label": "experts à vos côtés"
+    }
   ],
   "commitments": {
     "title": "Un partenaire qui s’engage à vos côtés",
@@ -111,67 +131,137 @@
         "title": "Comprendre",
         "short": "Besoins, objectifs et priorités",
         "text": "Nous échangeons sur votre projet, vos objectifs, vos utilisateurs et vos besoins afin de définir une direction claire.",
-        "tags": ["Analyse des besoins", "Objectifs", "Planification"]
+        "tags": [
+          "Analyse des besoins",
+          "Objectifs",
+          "Planification"
+        ]
       },
       {
         "title": "Concevoir",
         "short": "Structure, parcours et maquettes",
         "text": "Nous définissons la structure et l’expérience utilisateur, puis réalisons des maquettes que vous pouvez valider avant le développement.",
-        "tags": ["Architecture", "UX/UI Design", "Prototype"]
+        "tags": [
+          "Architecture",
+          "UX/UI Design",
+          "Prototype"
+        ]
       },
       {
         "title": "Développer",
         "short": "Réalisation, tests et livraison",
         "text": "Nous donnons vie au projet avec un développement progressif, des tests réguliers et une mise en ligne préparée avec soin.",
-        "tags": ["Développement", "Tests et validation", "Livraison"]
+        "tags": [
+          "Développement",
+          "Tests et validation",
+          "Livraison"
+        ]
       },
       {
         "title": "Faire évoluer",
         "short": "Suivi, améliorations et pérennité",
         "text": "Après la livraison, nous pouvons assurer le suivi du projet, identifier les améliorations utiles et l’adapter à vos nouveaux besoins.",
-        "tags": ["Suivi", "Améliorations", "Maintenance"]
+        "tags": [
+          "Suivi",
+          "Améliorations",
+          "Maintenance"
+        ]
       }
     ]
   },
-  "testimonials": {
-    "title": "Ils nous font confiance",
-    "text": "Ce que disent nos clients après la mise en ligne.",
-    "stars": "5 étoiles sur 5",
-    "choose": "Choisir un avis",
-    "previous": "Avis précédent",
-    "next": "Avis suivant",
-    "list": [
-      {
-        "quote": "Une équipe réactive qui a compris notre métier dès le premier atelier. Le site est rapide et nos clients le remarquent.",
-        "name": "Sarah M.",
-        "role": "Responsable communication",
-        "sector": "E-commerce"
+  "reviews": {
+    "title": "Ce que disent nos clients",
+    "text": "Les avis laissés sur notre fiche Google, tels quels.",
+    "count_one": "{{count}} avis sur Google",
+    "count_other": "{{count}} avis sur Google",
+    "stars": "{{rating}} étoiles sur 5",
+    "empty": "Retrouvez les avis de nos clients directement sur notre fiche Google.",
+    "all": "Voir nos avis sur Google",
+    "write": "Laisser un avis",
+    "source": "Avis publiés sur Google."
+  },
+  "quote": {
+    "title": "Simulez votre devis en 3 étapes",
+    "text": "Décrivez votre projet en une minute. Nous vous répondons avec un devis détaillé et gratuit.",
+    "steps": [
+      "Projet",
+      "Besoins",
+      "Récapitulatif"
+    ],
+    "headings": [
+      "Quel est votre projet ?",
+      "De quoi avez-vous besoin ?",
+      "Votre demande est prête"
+    ],
+    "project": "Projet",
+    "needs": "Besoins",
+    "multiple": "(plusieurs choix possibles)",
+    "stage": "Où en êtes-vous ?",
+    "deadline": "Délai souhaité",
+    "undecided": "À définir ensemble",
+    "types": {
+      "showcase": {
+        "title": "Site vitrine",
+        "text": "Présenter votre activité et être trouvé en ligne"
       },
-      {
-        "quote": "L’application a été livrée dans les délais, avec un vrai suivi après la mise en ligne.",
-        "name": "Karim B.",
-        "role": "Directeur général",
-        "sector": "Logistique"
+      "store": {
+        "title": "Boutique e-commerce",
+        "text": "Vendre vos produits sur Internet"
       },
-      {
-        "quote": "Nos demandes sont traitées avec sérieux, même dans l’urgence. Un partenaire de confiance.",
-        "name": "Yasmine L.",
-        "role": "Cheffe de projet digital",
-        "sector": "Santé"
+      "custom": {
+        "title": "Site ou plateforme sur mesure",
+        "text": "Réservation, annonces, espace client…"
       },
-      {
-        "quote": "Notre nouvelle plateforme a fait gagner du temps à toute l’équipe. Le résultat dépasse nos attentes.",
-        "name": "Nadir H.",
-        "role": "Directeur des opérations",
-        "sector": "Industrie"
+      "mobile": {
+        "title": "Application mobile",
+        "text": "Pour iPhone et Android"
       },
-      {
-        "quote": "Le référencement a doublé nos demandes de devis en quelques mois. Merci pour la transparence des rapports.",
-        "name": "Amel R.",
-        "role": "Fondatrice",
-        "sector": "Services"
+      "erp": {
+        "title": "Logiciel ERP",
+        "text": "Gérer ventes, stocks et clients"
       }
-    ]
+    },
+    "needList": {
+      "design": "Design personnalisé",
+      "seo": "Référencement Google",
+      "multilingual": "Plusieurs langues",
+      "blog": "Blog ou actualités",
+      "booking": "Réservation en ligne",
+      "maintenance": "Maintenance",
+      "payment": "Paiement en ligne",
+      "delivery": "Gestion des livraisons",
+      "stock": "Gestion des stocks",
+      "accounts": "Espace client",
+      "dashboard": "Tableau de bord",
+      "ios": "iPhone (iOS)",
+      "android": "Android",
+      "push": "Notifications",
+      "sales": "Ventes et achats",
+      "clients": "Suivi des clients",
+      "invoices": "Devis et factures",
+      "automation": "Automatisation",
+      "training": "Formation de l’équipe"
+    },
+    "stages": {
+      "idea": "J’ai juste une idée",
+      "new": "Nouveau projet prêt à démarrer",
+      "redesign": "Refonte d’un projet existant"
+    },
+    "deadlines": {
+      "asap": "Dès que possible",
+      "quarter": "Dans 1 à 3 mois",
+      "flexible": "Pas pressé"
+    },
+    "name": "Votre nom (facultatif)",
+    "details": "Précisions",
+    "detailsHint": "Votre activité, un exemple de site que vous aimez…",
+    "back": "Retour",
+    "next": "Continuer",
+    "copy": "Copier le texte",
+    "copied": "Texte copié ✓",
+    "send": "Envoyer sur WhatsApp",
+    "note": "WhatsApp s’ouvre avec votre demande déjà rédigée : il ne reste qu’à l’envoyer. Rien n’est enregistré sur ce site.",
+    "message": "Bonjour Alpha Web, je souhaite un devis pour mon projet :"
   },
   "faq": {
     "title": "Questions fréquentes",

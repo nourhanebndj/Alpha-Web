@@ -2,9 +2,10 @@ import { useEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { gsap, reduced } from "../motion";
 import Words from "./Words";
+import { GOOGLE_SNAPSHOT } from "../data/content";
 
 export default function Hero() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const root = useRef(null);
   const gl = useRef(null);
   const stage = useRef(null);
@@ -80,7 +81,7 @@ export default function Hero() {
             {t("hero.text")}
           </p>
           <div className="cta h-a">
-            <a className="btn" href="#contact">
+            <a className="btn" href="#devis">
               {t("hero.ctaTalk")}
             </a>
             <a className="btn out" href="#realisations">
@@ -95,7 +96,7 @@ export default function Hero() {
             <b>+10</b> {t("hero.badgeProjects")}
           </div>
           <div className="bdg b2">
-            <b dir="ltr">4.5/5</b> {t("hero.badgeSatisfaction")}
+            <b dir="ltr">{GOOGLE_SNAPSHOT.rating.toLocaleString(i18n.language, { minimumFractionDigits: 1 })}/5</b> {t("hero.badgeSatisfaction")}
           </div>
         </div>
       </div>

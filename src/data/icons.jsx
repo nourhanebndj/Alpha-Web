@@ -1,5 +1,12 @@
 
 export const ICONS = {
+  cart: (
+    <path
+      pathLength="1"
+      d="M2 3h3l2.6 12.2h10.6L21 7H6M9 20h.01M17 20h.01"
+    />
+  ),
+
   pen: (
     <path
       pathLength="1"

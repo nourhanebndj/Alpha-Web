@@ -10,7 +10,8 @@ import Stats from "./components/Stats";
 import Commitments from "./components/Commitments";
 import Projects from "./components/Projects";
 import Method from "./components/Method";
-import Testimonials from "./components/Testimonials";
+import GoogleReviews from "./components/GoogleReviews";
+import Quote from "./components/Quote";
 import Faq from "./components/Faq";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
@@ -41,7 +42,7 @@ function Page() {
     const cleanups = [
       enableTilt(root.current, ".card", 7),
       enableTilt(root.current, ".pj .th", 8),
-      enableTilt(root.current, ".stp, .tq", 3),
+      enableTilt(root.current, ".stp", 3),
     ];
     return () => cleanups.forEach((clean) => clean());
   }, []);
@@ -56,7 +57,8 @@ function Page() {
         <Commitments />
         <Projects />
         <Method />
-        <Testimonials />
+        <GoogleReviews />
+        <Quote />
         <Faq />
         <Contact />
       </main>

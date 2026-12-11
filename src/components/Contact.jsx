@@ -8,10 +8,11 @@ import {
   FaLocationDot,
   FaArrowUpRightFromSquare,
 } from "react-icons/fa6";
+import { CONTACT as SHARED } from "../data/content";
 
 const CONTACT = {
   email: "contact@alphaweb.dz",
-  whatsapp: "https://wa.me/213658934340",
+  whatsapp: `https://wa.me/${SHARED.whatsapp}`,
   instagram: "https://www.instagram.com/alpha_web23/",
   facebook: "https://www.facebook.com/profile.php?id=100093267014202",
   tiktok: "https://www.tiktok.com/@alpha.web66?_r=1&_t=ZS-99KC8sF69jA&fbclid=IwY2xjawVKACJleHRuA2FlbQIxMABwZG9mBWJyaWQRMW1oQzNnTWViSXN5TVY1SnJzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEeJxiP8MtWvtJKzZXBP2PiY7E6iV9jnk7QazPpk1n2utKbb3hLoy_E2RpUwCE_aem_81JBamDXPYttstvQdYTgsg",

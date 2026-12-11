@@ -25,7 +25,7 @@
     "ctaTalk": "Tell us about your project",
     "ctaWork": "See our work",
     "badgeProjects": "projects delivered",
-    "badgeSatisfaction": "client satisfaction"
+    "badgeSatisfaction": "on Google"
   },
   "services": {
     "title": "Everything you need to succeed online",
@@ -34,25 +34,45 @@
       {
         "title": "Websites",
         "text": "Modern, fast websites shaped around your goals.",
-        "items": ["Business websites", "Online stores", "Custom websites"]
+        "items": [
+          "Business websites",
+          "Online stores",
+          "Custom websites"
+        ]
       },
       {
         "title": "Apps",
         "text": "Intuitive apps that make everyday life easier for your users.",
-        "items": ["iOS and Android mobile apps", "Web apps", "Custom platforms"]
+        "items": [
+          "iOS and Android mobile apps",
+          "Web apps",
+          "Custom platforms"
+        ]
       },
       {
         "title": "ERP software",
         "text": "Management tools that bring your operations together and streamline them.",
-        "items": ["Sales and inventory management", "Customer and order management", "Process automation"]
+        "items": [
+          "Sales and inventory management",
+          "Customer and order management",
+          "Process automation"
+        ]
       }
     ]
   },
   "stats": [
-    { "suffix": "", "label": "projects delivered" },
-    { "suffix": " years", "label": "of digital expertise" },
-    { "suffix": "%", "label": "of clients who stay with us" },
-    { "suffix": "", "label": "experts by your side" }
+    {
+      "suffix": "",
+      "label": "projects delivered"
+    },
+    {
+      "suffix": " years",
+      "label": "of digital expertise"
+    },
+    {
+      "suffix": "",
+      "label": "experts by your side"
+    }
   ],
   "commitments": {
     "title": "A partner committed to your success",
@@ -111,67 +131,137 @@
         "title": "Understand",
         "short": "Needs, goals and priorities",
         "text": "We talk through your project, goals, users and needs to set a clear direction.",
-        "tags": ["Needs analysis", "Goals", "Planning"]
+        "tags": [
+          "Needs analysis",
+          "Goals",
+          "Planning"
+        ]
       },
       {
         "title": "Design",
         "short": "Structure, user flows and mockups",
         "text": "We define the structure and user experience, then create mockups for you to approve before development begins.",
-        "tags": ["Architecture", "UX/UI design", "Prototype"]
+        "tags": [
+          "Architecture",
+          "UX/UI design",
+          "Prototype"
+        ]
       },
       {
         "title": "Build",
         "short": "Development, testing and delivery",
         "text": "We bring the project to life through step-by-step development, regular testing and a carefully prepared launch.",
-        "tags": ["Development", "Testing and validation", "Delivery"]
+        "tags": [
+          "Development",
+          "Testing and validation",
+          "Delivery"
+        ]
       },
       {
         "title": "Evolve",
         "short": "Follow-up, improvements and longevity",
         "text": "After delivery, we can keep supporting the project, identify useful improvements and adapt it to your new needs.",
-        "tags": ["Follow-up", "Improvements", "Maintenance"]
+        "tags": [
+          "Follow-up",
+          "Improvements",
+          "Maintenance"
+        ]
       }
     ]
   },
-  "testimonials": {
-    "title": "They trust us",
-    "text": "What our clients say after going live.",
-    "stars": "5 out of 5 stars",
-    "choose": "Choose a review",
-    "previous": "Previous review",
-    "next": "Next review",
-    "list": [
-      {
-        "quote": "A responsive team that understood our business from the very first workshop. The site is fast and our customers notice.",
-        "name": "Sarah M.",
-        "role": "Communications manager",
-        "sector": "E-commerce"
+  "reviews": {
+    "title": "What our clients say",
+    "text": "Reviews left on our Google profile, unedited.",
+    "count_one": "{{count}} review on Google",
+    "count_other": "{{count}} reviews on Google",
+    "stars": "{{rating}} out of 5 stars",
+    "empty": "Read our clients' reviews directly on our Google profile.",
+    "all": "See our Google reviews",
+    "write": "Leave a review",
+    "source": "Reviews published on Google."
+  },
+  "quote": {
+    "title": "Build your quote request in 3 steps",
+    "text": "Describe your project in a minute. We reply with a detailed, free quote.",
+    "steps": [
+      "Project",
+      "Needs",
+      "Summary"
+    ],
+    "headings": [
+      "What is your project?",
+      "What do you need?",
+      "Your request is ready"
+    ],
+    "project": "Project",
+    "needs": "Needs",
+    "multiple": "(choose as many as you like)",
+    "stage": "Where are you now?",
+    "deadline": "Preferred timeline",
+    "undecided": "To be discussed",
+    "types": {
+      "showcase": {
+        "title": "Business website",
+        "text": "Present your business and get found online"
       },
-      {
-        "quote": "The app was delivered on time, with real follow-up after launch.",
-        "name": "Karim B.",
-        "role": "Managing director",
-        "sector": "Logistics"
+      "store": {
+        "title": "Online store",
+        "text": "Sell your products on the internet"
       },
-      {
-        "quote": "Our requests are handled seriously, even when they are urgent. A partner we can trust.",
-        "name": "Yasmine L.",
-        "role": "Digital project manager",
-        "sector": "Healthcare"
+      "custom": {
+        "title": "Custom website or platform",
+        "text": "Booking, listings, customer area…"
       },
-      {
-        "quote": "Our new platform has saved the whole team time. The result exceeds our expectations.",
-        "name": "Nadir H.",
-        "role": "Operations director",
-        "sector": "Industry"
+      "mobile": {
+        "title": "Mobile app",
+        "text": "For iPhone and Android"
       },
-      {
-        "quote": "SEO doubled our quote requests within a few months. Thank you for the transparent reporting.",
-        "name": "Amel R.",
-        "role": "Founder",
-        "sector": "Services"
+      "erp": {
+        "title": "ERP software",
+        "text": "Manage sales, stock and customers"
       }
-    ]
+    },
+    "needList": {
+      "design": "Custom design",
+      "seo": "Google SEO",
+      "multilingual": "Multiple languages",
+      "blog": "Blog or news",
+      "booking": "Online booking",
+      "maintenance": "Maintenance",
+      "payment": "Online payment",
+      "delivery": "Delivery management",
+      "stock": "Stock management",
+      "accounts": "Customer accounts",
+      "dashboard": "Dashboard",
+      "ios": "iPhone (iOS)",
+      "android": "Android",
+      "push": "Notifications",
+      "sales": "Sales and purchasing",
+      "clients": "Customer tracking",
+      "invoices": "Quotes and invoices",
+      "automation": "Automation",
+      "training": "Team training"
+    },
+    "stages": {
+      "idea": "I just have an idea",
+      "new": "New project, ready to start",
+      "redesign": "Redesign of an existing project"
+    },
+    "deadlines": {
+      "asap": "As soon as possible",
+      "quarter": "In 1 to 3 months",
+      "flexible": "No rush"
+    },
+    "name": "Your name (optional)",
+    "details": "Details",
+    "detailsHint": "Your business, a website you like…",
+    "back": "Back",
+    "next": "Continue",
+    "copy": "Copy the text",
+    "copied": "Text copied ✓",
+    "send": "Send on WhatsApp",
+    "note": "WhatsApp opens with your request already written: you just have to send it. Nothing is stored on this site.",
+    "message": "Hello Alpha Web, I would like a quote for my project:"
   },
   "faq": {
     "title": "Frequently asked questions",

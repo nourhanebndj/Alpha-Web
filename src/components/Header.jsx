@@ -53,7 +53,7 @@ export default function Header() {
               </button>
             ))}
           </div>
-          <a className="btn" href="#contact">
+          <a className="btn" href="#devis">
             {t("header.quote")}
           </a>
           <button className="burger" aria-expanded={open} onClick={() => setOpen((o) => !o)}>
