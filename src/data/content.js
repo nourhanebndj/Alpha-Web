@@ -76,7 +76,7 @@ export const GOOGLE_SNAPSHOT = {
 
 export const CONTACT = {
   email: "contact@alphaweb.dz",
-  phone: "+213 658 93 43 40",
+  phone: "+213 550 56 08 68",
   whatsapp: "213550560868",
 };
 
