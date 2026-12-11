@@ -30,9 +30,6 @@ export default function Footer() {
           </div>
           <div>
             <h4>{t("footer.contact")}</h4>
-            <a href={`mailto:${CONTACT.email}`}>
-              <bdi>{CONTACT.email}</bdi>
-            </a>
             <p>
               <span dir="ltr">{CONTACT.phone}</span>
             </p>

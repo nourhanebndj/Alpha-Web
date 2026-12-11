@@ -4,14 +4,12 @@ import {
   FaFacebookF,
   FaTiktok,
   FaWhatsapp,
-  FaEnvelope,
   FaLocationDot,
   FaArrowUpRightFromSquare,
 } from "react-icons/fa6";
 import { CONTACT as SHARED } from "../data/content";
 
 const CONTACT = {
-  email: "contact@alphaweb.dz",
   whatsapp: `https://wa.me/${SHARED.whatsapp}`,
   instagram: "https://www.instagram.com/alpha_web23/",
   facebook: "https://www.facebook.com/profile.php?id=100093267014202",
@@ -33,25 +31,6 @@ export default function Contact() {
 
         <div className="contact-grid">
           <div className="contact-info rv">
-            <div className="contact-card">
-              <div className="contact-icon">
-                <FaEnvelope />
-              </div>
-              <div className="contact-text">
-                <strong>{t("contact.email")}</strong>
-                <a href={`mailto:${CONTACT.email}`}>
-                  <bdi>{CONTACT.email}</bdi>
-                </a>
-              </div>
-              <a
-                className="contact-arrow"
-                href={`mailto:${CONTACT.email}`}
-                aria-label={t("contact.emailAria")}
-              >
-                <FaArrowUpRightFromSquare />
-              </a>
-            </div>
-
             <div className="contact-card">
               <div className="contact-icon">
                 <FaWhatsapp />
