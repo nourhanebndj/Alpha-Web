@@ -7,28 +7,25 @@
     "services": "Services",
     "projects": "Our work",
     "method": "Process",
-    "reviews": "Reviews"
+    "reviews": "Reviews",
+    "contact": "Contact"
   },
   "header": {
     "home": "Alpha Web, home",
     "mainNav": "Main navigation",
-    "quote": "Get a quote",
     "menu": "Menu",
-    "language": "Choose language"
+    "language": "Choose language",
+    "close": "Close"
   },
   "hero": {
-    "tag": "Websites · Apps · ERP software",
-    "titleStart": "Your",
-    "titleAccent": "digital",
-    "titleEnd": "projects come to life",
-    "text": "Websites, mobile apps and ERP software: solutions built around your needs.",
-    "ctaTalk": "Tell us about your project",
+    "title": "Your web agency in Annaba",
+    "text": "We build websites, mobile apps and ERP software for businesses in Annaba and across Algeria.",
+    "ctaQuote": "Get a free quote",
     "ctaWork": "See our work",
-    "badgeProjects": "projects delivered",
-    "badgeSatisfaction": "on Google"
+    "google": "{{rating}}/5 on Google, {{count}} reviews"
   },
   "services": {
-    "title": "Everything you need to succeed online",
+    "title": "What we build for you",
     "text": "One team to design, build and promote your digital product.",
     "list": [
       {
@@ -60,48 +57,39 @@
       }
     ]
   },
-  "stats": [
-    {
-      "suffix": "",
-      "label": "projects delivered"
-    },
-    {
-      "suffix": " years",
-      "label": "of digital expertise"
-    },
-    {
-      "suffix": "",
-      "label": "experts by your side"
-    }
-  ],
   "commitments": {
     "title": "A partner committed to your success",
-    "text": "We work as an extension of your team, from the first conversation until well after launch.",
-    "cta": "Tell us about your project",
+    "text": "More than 10 projects delivered, 4 years of digital expertise and over 3 experts by your side.",
     "list": [
       {
         "title": "A personal approach",
-        "text": "Every project starts by listening to your needs, so the solution fits your goals and your business."
+        "text": "Every project starts by listening to your needs, so the solution fits your business."
       },
       {
         "title": "Open communication",
-        "text": "You stay informed at every stage through regular conversations and clear progress updates."
+        "text": "Regular conversations and clear progress updates at every stage."
       },
       {
         "title": "Reliable timelines",
-        "text": "Structured organisation and careful planning keep work moving and agreed deadlines on track."
+        "text": "Careful planning to meet the deadlines we agree on."
       },
       {
         "title": "Reliable and scalable",
-        "text": "Carefully built solutions that are easy to extend and designed to support your growth over the long term."
+        "text": "Solutions that are easy to extend and support your growth over the long term."
       }
     ]
   },
   "projects": {
     "title": "Our work",
-    "text": "A selection of projects built to meet real needs.",
+    "text": "Three live projects, shown on desktop and on mobile.",
     "visit": "Visit the site",
     "list": [
+      {
+        "kind": "Booking website",
+        "title": "Le Point de Location",
+        "text": "A car rental agency in Annaba, presenting its vehicles and taking online bookings by location and dates.",
+        "alt": "Home page of the Le Point de Location car rental website"
+      },
       {
         "kind": "Classifieds platform",
         "title": "KhidmaCar",
@@ -109,100 +97,71 @@
         "alt": "Home page of the KhidmaCar classifieds platform"
       },
       {
-        "kind": "Booking website",
-        "title": "Le Point de Location",
-        "text": "The website of a car rental agency in Annaba, presenting its vehicles and taking online bookings by location and dates.",
-        "alt": "Home page of the Le Point de Location car rental website"
-      },
-      {
         "kind": "Business website",
         "title": "Le Gourmet Tlemcen",
-        "text": "The website of a restaurant in Tlemcen, with its story, menu and gallery, plus quick access to directions and phone bookings.",
+        "text": "A restaurant in Tlemcen, with its story, menu and gallery, plus quick access to directions and phone bookings.",
         "alt": "Home page of the Le Gourmet restaurant website in Tlemcen"
       }
-    ]
+    ],
+    "prev": "Previous project",
+    "next": "Next project",
+    "show": "Show {{name}}",
+    "pause": "Pause the slideshow",
+    "play": "Resume the slideshow",
+    "visitName": "Visit the {{name}} site",
+    "onPhone": "{{name}} website on a phone"
   },
   "method": {
     "title": "From idea to live product in four steps",
-    "text": "A clear process, with your approval at every stage.",
-    "stepsLabel": "Project steps",
     "list": [
       {
         "title": "Understand",
-        "short": "Needs, goals and priorities",
-        "text": "We talk through your project, goals, users and needs to set a clear direction.",
-        "tags": [
-          "Needs analysis",
-          "Goals",
-          "Planning"
-        ]
+        "text": "We talk through your goals, users and needs to set a clear direction."
       },
       {
         "title": "Design",
-        "short": "Structure, user flows and mockups",
-        "text": "We define the structure and user experience, then create mockups for you to approve before development begins.",
-        "tags": [
-          "Architecture",
-          "UX/UI design",
-          "Prototype"
-        ]
+        "text": "We create mockups for you to approve before development begins."
       },
       {
         "title": "Build",
-        "short": "Development, testing and delivery",
-        "text": "We bring the project to life through step-by-step development, regular testing and a carefully prepared launch.",
-        "tags": [
-          "Development",
-          "Testing and validation",
-          "Delivery"
-        ]
+        "text": "Step-by-step development, regular testing and a carefully prepared launch."
       },
       {
         "title": "Evolve",
-        "short": "Follow-up, improvements and longevity",
-        "text": "After delivery, we can keep supporting the project, identify useful improvements and adapt it to your new needs.",
-        "tags": [
-          "Follow-up",
-          "Improvements",
-          "Maintenance"
-        ]
+        "text": "After delivery, we follow the project and adapt it to your new needs."
       }
     ]
   },
   "reviews": {
     "title": "What our clients say",
-    "text": "Reviews left on our Google profile, unedited.",
     "count_one": "{{count}} review on Google",
     "count_other": "{{count}} reviews on Google",
     "stars": "{{rating}} out of 5 stars",
-    "empty": "Read our clients' reviews directly on our Google profile.",
     "all": "See our Google reviews",
     "write": "Leave a review",
-    "source": "Reviews published on Google."
+    "score": "{{rating}}/5"
   },
   "quote": {
-    "title": "Build your quote request in 3 steps",
-    "text": "Describe your project in a minute. We reply with a detailed, free quote.",
+    "title": "Your free quote in three steps",
     "steps": [
       "Project",
       "Needs",
-      "Summary"
+      "Timeline and sending"
     ],
     "headings": [
       "What is your project?",
       "What do you need?",
-      "Your request is ready"
+      "When would you like to start?"
     ],
     "project": "Project",
     "needs": "Needs",
-    "multiple": "(choose as many as you like)",
-    "stage": "Where are you now?",
+    "multiple": "Choose as many as you like.",
     "deadline": "Preferred timeline",
     "undecided": "To be discussed",
     "types": {
       "showcase": {
         "title": "Business website",
-        "text": "Present your business and get found online"
+        "text": "Present your business"
       },
       "store": {
         "title": "Online store",
@@ -242,26 +201,20 @@
       "automation": "Automation",
       "training": "Team training"
     },
-    "stages": {
-      "idea": "I just have an idea",
-      "new": "New project, ready to start",
-      "redesign": "Redesign of an existing project"
-    },
     "deadlines": {
       "asap": "As soon as possible",
       "quarter": "In 1 to 3 months",
       "flexible": "No rush"
     },
     "name": "Your name (optional)",
-    "details": "Details",
+    "details": "Details (optional)",
     "detailsHint": "Your business, a website you like…",
     "back": "Back",
     "next": "Continue",
-    "copy": "Copy the text",
-    "copied": "Text copied ✓",
     "send": "Send on WhatsApp",
-    "note": "WhatsApp opens with your request already written: you just have to send it. Nothing is stored on this site.",
-    "message": "Hello Alpha Web, I would like a quote for my project:"
+    "note": "At the end, WhatsApp opens with your request already written. Nothing is stored on this site.",
+    "message": "Hello Alpha Web, I would like a quote for my project:",
+    "stepsLabel": "Quote steps"
   },
   "faq": {
     "title": "Frequently asked questions",
@@ -285,24 +238,75 @@
     ]
   },
   "contact": {
-    "eyebrow": "CONTACT",
     "title": "Let’s talk about your project",
     "text": "Have an idea, a website or an app to build? Get in touch with us directly.",
-    "whatsapp": "WhatsApp",
-    "whatsappNote": "Message us directly",
-    "whatsappAria": "Contact us on WhatsApp",
-    "find": "Find us",
-    "findNote": "Annaba, Algeria · Social media",
-    "mapLink": "See our location",
-    "mapTitle": "Alpha Web location in Annaba"
+    "whatsappAria": "Message us on WhatsApp"
   },
   "footer": {
-    "services": "Services",
-    "webSites": "Websites",
-    "mobileApps": "Mobile apps",
-    "erp": "ERP software",
-    "agency": "Agency",
+    "rights": "All rights reserved.",
+    "place": "Web agency in Annaba, Algeria",
+    "site": "The site",
     "contact": "Contact",
-    "rights": "All rights reserved."
+    "follow": "Follow us",
+    "quote": "Free quote"
+  },
+  "agency": {
+    "techs": "Technologies we use"
+  },
+  "trades": {
+    "title": "A solution for your line of work",
+    "text": "A few examples of what we can build for your business.",
+    "list": [
+      {
+        "title": "Restaurants and cafés",
+        "text": "Your menu, your gallery, directions and phone bookings."
+      },
+      {
+        "title": "Car rental",
+        "text": "Your vehicles online, with booking by location and dates."
+      },
+      {
+        "title": "Shops and retailers",
+        "text": "A catalogue, online payment and delivery tracking."
+      },
+      {
+        "title": "Practices and professionals",
+        "text": "A clear presentation of your services and online appointment booking."
+      },
+      {
+        "title": "Classified ads",
+        "text": "A platform with search by category and municipality, plus customer accounts."
+      },
+      {
+        "title": "Companies and distributors",
+        "text": "An ERP for your sales, stock, customers and invoices."
+      }
+    ]
+  },
+  "care": {
+    "title": "After launch, we stay by your side",
+    "cta": "Talk about maintenance",
+    "list": [
+      {
+        "title": "Updates",
+        "text": "Your website or app stays up to date."
+      },
+      {
+        "title": "Backups",
+        "text": "Your content is backed up."
+      },
+      {
+        "title": "Security",
+        "text": "We look after the security of your site."
+      },
+      {
+        "title": "Training",
+        "text": "Your team learns to manage the content on its own."
+      },
+      {
+        "title": "New features",
+        "text": "We add the features you need."
+      }
+    ]
   }
 }

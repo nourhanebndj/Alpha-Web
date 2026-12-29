@@ -1,13 +1,12 @@
 import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
-import Head from "./Head";
 import { GOOGLE_PROFILE, GOOGLE_SNAPSHOT } from "../data/content";
 
 function Stars({ value, label }) {
   return (
-    <span className="gstars" role="img" aria-label={label}>
+    <span className="stars" role="img" aria-label={label}>
       {[1, 2, 3, 4, 5].map((i) => (
-        <i key={i} className={value >= i - 0.25 ? "on" : value >= i - 0.75 ? "half" : ""} aria-hidden="true">
+        <i key={i} className={value >= i - 0.25 ? "" : "off"} aria-hidden="true">
           ★
         </i>
       ))}
@@ -19,77 +18,79 @@ function Stars({ value, label }) {
 // renvoyés par /api/google-reviews quand la clé Google est configurée sur Vercel.
 export default function GoogleReviews() {
   const { t, i18n } = useTranslation();
+  const lang = i18n.language;
   const [data, setData] = useState(GOOGLE_SNAPSHOT);
 
   useEffect(() => {
     let alive = true;
-    fetch(`/api/google-reviews?lang=${i18n.language}`)
+    fetch(`/api/google-reviews?lang=${lang}`)
       .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
       .then((d) => alive && typeof d.rating === "number" && setData(d))
       .catch(() => {});
     return () => {
       alive = false;
     };
-  }, [i18n.language]);
+  }, [lang]);
 
-  const starsLabel = (value) => t("reviews.stars", { rating: value.toLocaleString(i18n.language, { maximumFractionDigits: 1 }) });
+  const number = (value) => value.toLocaleString(lang, { maximumFractionDigits: 1 });
+  const starsLabel = (value) => t("reviews.stars", { rating: number(value) });
+  const { reviews } = data;
 
   return (
-    <section id="avis">
+    <section id="avis" className="tint">
       <div className="wrap">
-        <Head title={t("reviews.title")} text={t("reviews.text")} />
-        <div className="greviews rv">
-          {data && (
-            <div className="gsum">
-              <b className="gscore">{data.rating.toLocaleString(i18n.language, { minimumFractionDigits: 1, maximumFractionDigits: 1 })}</b>
-              <div>
-                <Stars value={data.rating} label={starsLabel(data.rating)} />
-                <span>{t("reviews.count", { count: data.count })}</span>
-              </div>
+        <div className="reviews-top">
+          <h2>{t("reviews.title")}</h2>
+          <div className="score">
+            <b dir="ltr">{t("reviews.score", { rating: number(data.rating) })}</b>
+            <div>
+              <Stars value={data.rating} label={starsLabel(data.rating)} />
+              <span>{t("reviews.count", { count: data.count })}</span>
             </div>
-          )}
+          </div>
+        </div>
 
-          {data?.reviews?.length > 0 && (
-            <div className={data.reviews.length === 1 ? "glist one" : "glist"}>
-              {data.reviews.map((r, i) => (
-                <article className="gcard" key={i}>
-                  <div className="ghead">
-                    {r.photo ? (
-                      <img src={r.photo} alt="" width="44" height="44" loading="lazy" referrerPolicy="no-referrer" />
+        {reviews.length > 0 && (
+          <div className={reviews.length === 1 ? "bubbles one" : "bubbles"}>
+            {reviews.map((r, i) => (
+              <figure key={i}>
+                <blockquote dir="auto" lang={r.date ? "fr" : undefined}>
+                  {r.text}
+                </blockquote>
+                <figcaption>
+                  {r.photo ? (
+                    <img src={r.photo} alt="" width="56" height="56" loading="lazy" referrerPolicy="no-referrer" />
+                  ) : (
+                    <span className="initial" aria-hidden="true">
+                      {r.author.charAt(0)}
+                    </span>
+                  )}
+                  <div>
+                    {r.authorUrl ? (
+                      <a href={r.authorUrl} target="_blank" rel="noopener noreferrer">
+                        <bdi>{r.author}</bdi>
+                      </a>
                     ) : (
-                      <span className="gav" aria-hidden="true">
-                        {r.author.charAt(0)}
-                      </span>
+                      <b>
+                        <bdi>{r.author}</bdi>
+                      </b>
                     )}
-                    <div>
-                      {r.authorUrl ? (
-                        <a href={r.authorUrl} target="_blank" rel="noopener noreferrer" dir="auto">
-                          {r.author}
-                        </a>
-                      ) : (
-                        <b dir="auto">{r.author}</b>
-                      )}
-                      <small>{r.time || new Date(r.date).toLocaleDateString(i18n.language, { month: "long", year: "numeric" })}</small>
-                    </div>
+                    <small>{r.time || new Date(r.date).toLocaleDateString(lang, { month: "long", year: "numeric" })}</small>
                   </div>
                   <Stars value={r.rating} label={starsLabel(r.rating)} />
-                  <p dir="auto" lang={r.date ? "fr" : undefined}>{r.text}</p>
-                </article>
-              ))}
-            </div>
-          )}
-
-          {data === false && <p className="gempty">{t("reviews.empty")}</p>}
-
-          <div className="gactions">
-            <a className="btn" href={data?.url || GOOGLE_PROFILE} target="_blank" rel="noopener noreferrer">
-              {t("reviews.all")}
-            </a>
-            <a className="btn out" href={data?.writeUrl || GOOGLE_PROFILE} target="_blank" rel="noopener noreferrer">
-              {t("reviews.write")}
-            </a>
+                </figcaption>
+              </figure>
+            ))}
           </div>
-          {data && <p className="gsource">{t("reviews.source")}</p>}
+        )}
+
+        <div className="cta">
+          <a className="btn" href={data.url || GOOGLE_PROFILE} target="_blank" rel="noopener noreferrer">
+            {t("reviews.all")}
+          </a>
+          <a className="btn line" href={data.writeUrl || GOOGLE_PROFILE} target="_blank" rel="noopener noreferrer">
+            {t("reviews.write")}
+          </a>
         </div>
       </div>
     </section>

@@ -7,28 +7,25 @@
     "services": "Services",
     "projects": "Réalisations",
     "method": "Méthode",
-    "reviews": "Avis clients"
+    "reviews": "Avis clients",
+    "contact": "Contact"
   },
   "header": {
     "home": "Alpha Web, accueil",
     "mainNav": "Navigation principale",
-    "quote": "Demander un devis",
     "menu": "Menu",
-    "language": "Choisir la langue"
+    "language": "Choisir la langue",
+    "close": "Fermer"
   },
   "hero": {
-    "tag": "Sites web · Applications · Logiciels ERP",
-    "titleStart": "Vos projets",
-    "titleAccent": "digitaux",
-    "titleEnd": "prennent vie",
-    "text": "Sites web, applications mobiles et logiciels ERP : des solutions adaptées à vos besoins.",
-    "ctaTalk": "Parler de votre projet",
+    "title": "Votre agence web à Annaba",
+    "text": "Nous créons des sites web, des applications mobiles et des logiciels ERP pour les entreprises, à Annaba et partout en Algérie.",
+    "ctaQuote": "Demander un devis gratuit",
     "ctaWork": "Voir nos réalisations",
-    "badgeProjects": "projets livrés",
-    "badgeSatisfaction": "sur Google"
+    "google": "{{rating}}/5 sur Google, {{count}} avis"
   },
   "services": {
-    "title": "Tout ce qu’il faut pour réussir en ligne",
+    "title": "Ce que nous créons pour vous",
     "text": "Une seule équipe pour concevoir, développer et promouvoir votre produit digital.",
     "list": [
       {
@@ -60,48 +57,39 @@
       }
     ]
   },
-  "stats": [
-    {
-      "suffix": "",
-      "label": "projets livrés"
-    },
-    {
-      "suffix": " ans",
-      "label": "d’expertise digitale"
-    },
-    {
-      "suffix": "",
-      "label": "experts à vos côtés"
-    }
-  ],
   "commitments": {
     "title": "Un partenaire qui s’engage à vos côtés",
-    "text": "Nous travaillons comme une extension de votre équipe, du premier échange jusqu’après la livraison.",
-    "cta": "Parler de votre projet",
+    "text": "Plus de 10 projets livrés, 4 ans d’expertise digitale et plus de 3 experts à vos côtés.",
     "list": [
       {
         "title": "Une approche personnalisée",
-        "text": "Chaque projet commence par l’écoute de vos besoins afin de concevoir une solution adaptée à vos objectifs et à votre activité."
+        "text": "Chaque projet commence par l’écoute de vos besoins, pour une solution adaptée à votre activité."
       },
       {
         "title": "Une communication transparente",
-        "text": "Vous restez informé à chaque étape grâce à des échanges réguliers et à un suivi clair de l’avancement de votre projet."
+        "text": "Des échanges réguliers et un suivi clair de l’avancement, à chaque étape."
       },
       {
         "title": "Des délais maîtrisés",
-        "text": "Une organisation structurée et une planification précise pour avancer efficacement et respecter les échéances convenues."
+        "text": "Une planification précise pour respecter les échéances convenues."
       },
       {
         "title": "Fiabilité et évolutivité",
-        "text": "Des solutions conçues avec soin, faciles à faire évoluer et pensées pour accompagner durablement le développement de votre activité."
+        "text": "Des solutions faciles à faire évoluer, qui accompagnent durablement votre développement."
       }
     ]
   },
   "projects": {
     "title": "Nos réalisations",
-    "text": "Découvrez une sélection de projets conçus pour répondre à des besoins concrets.",
+    "text": "Trois projets en ligne, à découvrir sur ordinateur et sur téléphone.",
     "visit": "Visiter le site",
     "list": [
+      {
+        "kind": "Site de réservation",
+        "title": "Le Point de Location",
+        "text": "Une agence de location de voitures à Annaba : présentation des véhicules et réservation en ligne selon le lieu et les dates.",
+        "alt": "Page d’accueil du site de location de voitures Le Point de Location"
+      },
       {
         "kind": "Plateforme d’annonces",
         "title": "KhidmaCar",
@@ -109,100 +97,71 @@
         "alt": "Page d’accueil de la plateforme d’annonces KhidmaCar"
       },
       {
-        "kind": "Site de réservation",
-        "title": "Le Point de Location",
-        "text": "Le site d’une agence de location de voitures à Annaba : présentation des véhicules et réservation en ligne selon le lieu et les dates.",
-        "alt": "Page d’accueil du site de location de voitures Le Point de Location"
-      },
-      {
         "kind": "Site vitrine",
         "title": "Le Gourmet Tlemcen",
-        "text": "Le site d’un restaurant à Tlemcen : son histoire, sa carte, sa galerie et un accès direct à l’itinéraire et à la réservation par téléphone.",
+        "text": "Un restaurant à Tlemcen : son histoire, sa carte, sa galerie et un accès direct à l’itinéraire et à la réservation par téléphone.",
         "alt": "Page d’accueil du site du restaurant Le Gourmet à Tlemcen"
       }
-    ]
+    ],
+    "prev": "Projet précédent",
+    "next": "Projet suivant",
+    "show": "Afficher {{name}}",
+    "pause": "Mettre le défilement en pause",
+    "play": "Relancer le défilement",
+    "visitName": "Visiter le site {{name}}",
+    "onPhone": "Site {{name}} sur téléphone"
   },
   "method": {
     "title": "De l’idée au produit en ligne, en quatre étapes",
-    "text": "Un processus clair, avec votre validation à chaque étape.",
-    "stepsLabel": "Étapes du projet",
     "list": [
       {
         "title": "Comprendre",
-        "short": "Besoins, objectifs et priorités",
-        "text": "Nous échangeons sur votre projet, vos objectifs, vos utilisateurs et vos besoins afin de définir une direction claire.",
-        "tags": [
-          "Analyse des besoins",
-          "Objectifs",
-          "Planification"
-        ]
+        "text": "Nous échangeons sur vos objectifs, vos utilisateurs et vos besoins afin de définir une direction claire."
       },
       {
         "title": "Concevoir",
-        "short": "Structure, parcours et maquettes",
-        "text": "Nous définissons la structure et l’expérience utilisateur, puis réalisons des maquettes que vous pouvez valider avant le développement.",
-        "tags": [
-          "Architecture",
-          "UX/UI Design",
-          "Prototype"
-        ]
+        "text": "Nous réalisons des maquettes que vous pouvez valider avant le développement."
       },
       {
         "title": "Développer",
-        "short": "Réalisation, tests et livraison",
-        "text": "Nous donnons vie au projet avec un développement progressif, des tests réguliers et une mise en ligne préparée avec soin.",
-        "tags": [
-          "Développement",
-          "Tests et validation",
-          "Livraison"
-        ]
+        "text": "Un développement progressif, des tests réguliers et une mise en ligne préparée avec soin."
       },
       {
         "title": "Faire évoluer",
-        "short": "Suivi, améliorations et pérennité",
-        "text": "Après la livraison, nous pouvons assurer le suivi du projet, identifier les améliorations utiles et l’adapter à vos nouveaux besoins.",
-        "tags": [
-          "Suivi",
-          "Améliorations",
-          "Maintenance"
-        ]
+        "text": "Après la livraison, nous suivons le projet et l’adaptons à vos nouveaux besoins."
       }
     ]
   },
   "reviews": {
     "title": "Ce que disent nos clients",
-    "text": "Les avis laissés sur notre fiche Google, tels quels.",
     "count_one": "{{count}} avis sur Google",
     "count_other": "{{count}} avis sur Google",
     "stars": "{{rating}} étoiles sur 5",
-    "empty": "Retrouvez les avis de nos clients directement sur notre fiche Google.",
     "all": "Voir nos avis sur Google",
     "write": "Laisser un avis",
-    "source": "Avis publiés sur Google."
+    "score": "{{rating}}/5"
   },
   "quote": {
-    "title": "Simulez votre devis en 3 étapes",
-    "text": "Décrivez votre projet en une minute. Nous vous répondons avec un devis détaillé et gratuit.",
+    "title": "Votre devis gratuit en trois étapes",
     "steps": [
       "Projet",
       "Besoins",
-      "Récapitulatif"
+      "Délai et envoi"
     ],
     "headings": [
       "Quel est votre projet ?",
       "De quoi avez-vous besoin ?",
-      "Votre demande est prête"
+      "Quand voulez-vous commencer ?"
     ],
     "project": "Projet",
     "needs": "Besoins",
-    "multiple": "(plusieurs choix possibles)",
-    "stage": "Où en êtes-vous ?",
+    "multiple": "Plusieurs choix possibles.",
     "deadline": "Délai souhaité",
     "undecided": "À définir ensemble",
     "types": {
       "showcase": {
         "title": "Site vitrine",
-        "text": "Présenter votre activité et être trouvé en ligne"
+        "text": "Présenter votre activité"
       },
       "store": {
         "title": "Boutique e-commerce",
@@ -242,26 +201,20 @@
       "automation": "Automatisation",
       "training": "Formation de l’équipe"
     },
-    "stages": {
-      "idea": "J’ai juste une idée",
-      "new": "Nouveau projet prêt à démarrer",
-      "redesign": "Refonte d’un projet existant"
-    },
     "deadlines": {
       "asap": "Dès que possible",
       "quarter": "Dans 1 à 3 mois",
       "flexible": "Pas pressé"
     },
     "name": "Votre nom (facultatif)",
-    "details": "Précisions",
+    "details": "Précisions (facultatif)",
     "detailsHint": "Votre activité, un exemple de site que vous aimez…",
     "back": "Retour",
     "next": "Continuer",
-    "copy": "Copier le texte",
-    "copied": "Texte copié ✓",
     "send": "Envoyer sur WhatsApp",
-    "note": "WhatsApp s’ouvre avec votre demande déjà rédigée : il ne reste qu’à l’envoyer. Rien n’est enregistré sur ce site.",
-    "message": "Bonjour Alpha Web, je souhaite un devis pour mon projet :"
+    "note": "À la fin, WhatsApp s’ouvre avec votre demande déjà rédigée. Rien n’est enregistré sur ce site.",
+    "message": "Bonjour Alpha Web, je souhaite un devis pour mon projet :",
+    "stepsLabel": "Étapes du devis"
   },
   "faq": {
     "title": "Questions fréquentes",
@@ -285,24 +238,75 @@
     ]
   },
   "contact": {
-    "eyebrow": "CONTACT",
     "title": "Parlons de votre projet",
     "text": "Une idée, un site web ou une application à développer ? Contactez-nous directement.",
-    "whatsapp": "WhatsApp",
-    "whatsappNote": "Écrivez-nous directement",
-    "whatsappAria": "Contacter sur WhatsApp",
-    "find": "Retrouvez-nous",
-    "findNote": "Annaba, Algérie · Réseaux sociaux",
-    "mapLink": "Voir notre localisation",
-    "mapTitle": "Localisation d’Alpha Web à Annaba"
+    "whatsappAria": "Écrire sur WhatsApp"
   },
   "footer": {
-    "services": "Services",
-    "webSites": "Sites web",
-    "mobileApps": "Applications mobiles",
-    "erp": "Logiciels ERP",
-    "agency": "Agence",
+    "rights": "Tous droits réservés.",
+    "place": "Agence web à Annaba, Algérie",
+    "site": "Le site",
     "contact": "Contact",
-    "rights": "Tous droits réservés."
+    "follow": "Suivez-nous",
+    "quote": "Devis gratuit"
+  },
+  "agency": {
+    "techs": "Les technologies que nous utilisons"
+  },
+  "trades": {
+    "title": "Une solution pour votre métier",
+    "text": "Quelques exemples de ce que nous pouvons créer selon votre activité.",
+    "list": [
+      {
+        "title": "Restaurants et cafés",
+        "text": "Votre carte, votre galerie, l’itinéraire et la réservation par téléphone."
+      },
+      {
+        "title": "Location de voitures",
+        "text": "Vos véhicules en ligne et la réservation selon le lieu et les dates."
+      },
+      {
+        "title": "Commerces et boutiques",
+        "text": "Un catalogue, le paiement en ligne et le suivi des livraisons."
+      },
+      {
+        "title": "Cabinets et professions libérales",
+        "text": "Une présentation claire de vos services et la prise de rendez-vous en ligne."
+      },
+      {
+        "title": "Petites annonces",
+        "text": "Une plateforme avec recherche par catégorie, par commune et espace client."
+      },
+      {
+        "title": "Entreprises et distributeurs",
+        "text": "Un ERP pour vos ventes, vos stocks, vos clients et vos factures."
+      }
+    ]
+  },
+  "care": {
+    "title": "Après la mise en ligne, nous restons à vos côtés",
+    "cta": "Parler de la maintenance",
+    "list": [
+      {
+        "title": "Mises à jour",
+        "text": "Votre site ou votre application reste à jour."
+      },
+      {
+        "title": "Sauvegardes",
+        "text": "Votre contenu est sauvegardé."
+      },
+      {
+        "title": "Sécurité",
+        "text": "Nous veillons à la sécurité de votre site."
+      },
+      {
+        "title": "Formation",
+        "text": "Votre équipe apprend à gérer les contenus en autonomie."
+      },
+      {
+        "title": "Évolutions",
+        "text": "Nous ajoutons les fonctions dont vous avez besoin."
+      }
+    ]
   }
 }
